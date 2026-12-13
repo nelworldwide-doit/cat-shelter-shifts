@@ -1,7 +1,7 @@
 # Cat Shelter Shifts
 
 A mobile app (Expo / React Native) for scheduling the volunteers of a small cat shelter.
-Made for the Graded Product Design development project, Savonia University of Applied Sciences, 2026.
+Made for the Product Design development project, Savonia University of Applied Sciences, 2026.
 
 The app uses hard-coded demo data and has no backend.
 
